@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vault Admin</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; }
+    input, button { padding: .5rem; margin: .25rem 0; }
+    table { border-collapse: collapse; width: 100%; margin-top: 1rem; }
+    th, td { border: 1px solid #8884; padding: .4rem .6rem; text-align: left; font-size: .9rem; }
+    .error { color: #c0392b; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <h1>Vault Admin</h1>
+
+  <section id="login-block">
+    <h2>Вход</h2>
+    <form id="login-form">
+      <input id="email" type="email" placeholder="email" required><br>
+      <input id="password" type="password" placeholder="пароль" required><br>
+      <button type="submit">Войти</button>
+    </form>
+  </section>
+
+  <section id="admin-block" class="hidden">
+    <button id="logout">Выйти</button>
+    <h2>Клиенты</h2>
+    <form id="client-form">
+      <input id="client-name" placeholder="Название клиента" required>
+      <label><input id="client-confidential" type="checkbox" checked> confidential</label>
+      <button type="submit">Создать клиента</button>
+    </form>
+    <table>
+      <thead><tr><th>ID</th><th>client_id</th><th>Название</th><th>Confidential</th><th>Создан</th></tr></thead>
+      <tbody id="clients-body"></tbody>
+    </table>
+  </section>
+
+  <p id="message" class="error"></p>
+  <script src="app.js"></script>
+</body>
+</html>
