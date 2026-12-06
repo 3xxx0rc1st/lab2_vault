@@ -10,7 +10,7 @@ SQLite (dev), pytest + httpx.
 ## Установка
 
 ```bash
-git clone <url> && cd lab2_vault
+git clone git@github.com:3xxx0rc1st/lab2_vault.git && cd lab2_vault
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
